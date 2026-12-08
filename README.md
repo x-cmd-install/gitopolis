@@ -36,22 +36,22 @@ Total: **5,958** lines of code across **26** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 70 · **Forks**: 6 · **Open issues**: 68 · **Contributors**: 3
+- **Stars**: 70 · **Forks**: 6 · **Open issues**: 69 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 21 · **Open PRs**: 0 · **Closed issues**: 55 · **Open issues**: 13 · **Commits**: 519
+- **Releases**: 68 · **Merged PRs**: 21 · **Open PRs**: 0 · **Closed issues**: 55 · **Open issues**: 14 · **Commits**: 519
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 30 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-08 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-18 | 30 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for gitopolis lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:27:27Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:54:45Z._
