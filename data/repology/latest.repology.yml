@@ -2,8 +2,8 @@
   srcname: gitopolis
   binname: gitopolis
   visiblename: gitopolis
-  version: 1.17.2
-  origversion: 1.17.2-1
+  version: 1.19.1
+  origversion: 1.19.1-1
   status: unique
   summary: CLI tool to manage multiple git repositories
   maintainers:
@@ -14,8 +14,8 @@
   srcname: gitopolis-bin
   binname: gitopolis-bin
   visiblename: gitopolis-bin
-  version: 1.17.2
-  origversion: 1.17.2-1
+  version: 1.19.1
+  origversion: 1.19.1-1
   status: unique
   summary: CLI tool to manage multiple git repositories; run commands, clone, and organize repos with tags
   maintainers:
