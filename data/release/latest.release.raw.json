@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1751405,
       "digest": "sha256:bcd3fcee0fa874c6ee83beb141e8ed6375e84835c4b77b8715760a87f4f13ca3",
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2026-11-26T00:45:43Z",
       "updated_at": "2026-11-26T00:45:43Z",
       "browser_download_url": "https://github.com/timabell/gitopolis/releases/download/v1.19.1/gitopolis-linux-x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1734984,
       "digest": "sha256:e09a8c772270c03602f4c62311ba2e98bb19feb3176282a4fa8530b0cf1659e8",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-26T00:45:43Z",
       "updated_at": "2026-11-26T00:45:43Z",
       "browser_download_url": "https://github.com/timabell/gitopolis/releases/download/v1.19.1/gitopolis-windows-x86_64.zip"
