@@ -36,7 +36,7 @@ Total: **5,958** lines of code across **26** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 70 · **Forks**: 6 · **Open issues**: 69 · **Contributors**: 3
+- **Stars**: 71 · **Forks**: 6 · **Open issues**: 69 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **5,958** lines of code across **26** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 29 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-19 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-29 | 29 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for gitopolis lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:08:33Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:58:57Z._
